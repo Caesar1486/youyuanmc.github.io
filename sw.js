@@ -1,4 +1,4 @@
-const UPS=["https://44eb495ef219ecb5-180-184-45-21.serveousercontent.com", "https://c44e7c43b06ffef9-101-126-50-144.serveousercontent.com", "https://835216c6a93c96e6-180-184-45-21.serveousercontent.com", "https://reno-alternative-rendered-soviet.trycloudflare.com"];
+const UPS=["https://e9967b22c6f268aa-180-184-45-21.serveousercontent.com", "https://44eb495ef219ecb5-180-184-45-21.serveousercontent.com", "https://c44e7c43b06ffef9-101-126-50-144.serveousercontent.com", "https://835216c6a93c96e6-180-184-45-21.serveousercontent.com"];
 self.addEventListener("install",e=>self.skipWaiting());
 self.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch",function(e){
